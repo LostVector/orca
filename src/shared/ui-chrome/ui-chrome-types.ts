@@ -51,6 +51,8 @@ export type WorktreeCardProperty =
   | 'inline-agents'
   // Execution-host pill, shown only when the visible workspaces span more than one host; on by default.
   | 'host'
+  // Base name of the workspace's folder, for when it differs from the branch; off by default.
+  | 'path'
 
 export type WorktreeCardMode = 'Default' | 'Compact'
 

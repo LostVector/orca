@@ -138,7 +138,9 @@ export const PROPERTY_OPTIONS = localizeChoices<ChoiceId<typeof WORKSPACE_CARD_P
       translate('auto.components.sidebar.SidebarWorkspaceOptionsMenu.b64d8bcca0', 'Ports'),
     'inline-agents': () =>
       translate('auto.components.sidebar.SidebarWorkspaceOptionsMenu.d7084e8bc8', 'Agent activity'),
-    host: () => translate('auto.components.sidebar.SidebarWorkspaceOptionsMenu.host', 'Host')
+    host: () => translate('auto.components.sidebar.SidebarWorkspaceOptionsMenu.host', 'Host'),
+    path: () =>
+      translate('auto.components.sidebar.SidebarWorkspaceOptionsMenu.folderName', 'Folder name')
   }
 )
 
@@ -174,7 +176,12 @@ const CARD_DISPLAY_LABELS: Record<
             'auto.components.sidebar.SidebarWorkspaceOptionsMenu.folderPathIdentity',
             'Branch / folder path'
           )
-        : translate('auto.components.sidebar.SidebarWorkspaceOptionsMenu.219ebf1961', 'Branch name')
+        : translate(
+            'auto.components.sidebar.SidebarWorkspaceOptionsMenu.219ebf1961',
+            'Branch name'
+          ),
+  path: () =>
+    translate('auto.components.sidebar.SidebarWorkspaceOptionsMenu.folderName', 'Folder name')
 }
 
 export function getWorktreeCardDisplayOptions(
